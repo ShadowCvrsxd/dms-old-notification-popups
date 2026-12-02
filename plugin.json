@@ -1,0 +1,11 @@
+{
+  "id": "oldNotificationPopups",
+  "name": "Old Notification Popups",
+  "description": "Restores the v1.6.3 notification popups and temporarily disables the built-in popup manager while enabled.",
+  "version": "1.0.0",
+  "author": "local",
+  "type": "daemon",
+  "component": "./OldNotificationPopups.qml",
+  "icon": "notifications",
+  "requires_dms": ">=2.0.0"
+}
